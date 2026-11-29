@@ -1,0 +1,5 @@
+Prakshut Josjis - cara pasang lewat GitHub
+1. Di repo GitHub, upload 7 file ini: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png (jangan upload zip-nya).
+   Kalau repo lama (Plotting-Titik) dipakai lagi, timpa file yang namanya sama.
+2. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+3. Buka link github.io di Chrome Android, tunggu termuat penuh, menu titik tiga > Instal aplikasi.
